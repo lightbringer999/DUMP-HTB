@@ -1,0 +1,28 @@
+# Nmap 7.94SVN scan initiated Sun Jan 11 16:15:51 2026 as: nmap -sCV -T5 -vv -oN scan.nmap 10.129.69.153
+Nmap scan report for 10.129.69.153
+Host is up, received echo-reply ttl 63 (0.15s latency).
+Scanned at 2026-01-11 16:15:52 IST for 14s
+Not shown: 998 closed tcp ports (reset)
+PORT   STATE SERVICE REASON         VERSION
+22/tcp open  ssh     syn-ack ttl 63 OpenSSH 8.4p1 Debian 5+deb11u5 (protocol 2.0)
+| ssh-hostkey: 
+|   3072 fb:31:61:8d:2f:86:e5:60:f9:e6:24:a3:1c:62:0c:ae (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDZlPUfUiXjuu0zPmGzg9WzU7lTO0Mfy3mPJBTnhYAMAZndpYDE7fxEoieCNo8iLBNal/NY/SHHFyHTKOFQwrMMG4ht7yw5jR0czptNt/KDgFN86AoqCEHnffAh9dEgs+tcestxehXtlf1i92IEUjehwP1252ABeXegMXhh/JjcHG9JThUgqajmJepSTXBILyTpeeACMfR8PlxmjCigUCTxw9M8cjo8PnvWko0AfspqPUH+ELO9YfCaleY4APuVvNlpOawDO311/+jCHYhPdSDLBTh36WJlF9V1VAt33HUWJ0sDHih2M4GI9GsfTSsAZfirBVFNvoNJcoRBUS/jXMOt0ICsLivJsyZh69d8cJ4OI0BFUfC3muOoCDNxpEF7dM1dx02mmaZSr8G1dKBX+/j9rV9iUdaoe716WO0kbQJEbODHaecW+/OAS3NQWt8KPzB7ntQhzsNliIJkvVXM9UclXNlvaVGgqmWhP6Jy7nW+/Z0jbr3mm9WO2V7AOK4OPpc=
+|   256 0c:b7:c4:fb:4a:fc:31:1b:e9:4b:0b:d1:19:56:2f:ce (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBH4w3KT2z1Vq9nBl722wyo7w8y5JQKDLRi4qPvHSQKfBROk377VWCyz92CC2rHn0u7vCkdMtNLvz1aEckiP6Esc=
+|   256 3c:c6:e8:71:4d:9a:d5:1d:86:dd:dd:6c:82:ee:7e:4d (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAO3KMJ1iNSmh6C+bSJSua10jxEVhpjruu0mtVpsgxo6
+80/tcp open  http    syn-ack ttl 63 Apache httpd 2.4.65 ((Debian))
+|_http-title: hdmpll?
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+|_http-server-header: Apache/2.4.65 (Debian)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/bin/../share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Jan 11 16:16:06 2026 -- 1 IP address (1 host up) scanned in 14.49 seconds
